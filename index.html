@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Rian Pluma Gomes</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Arial, sans-serif; }
+    body {
+        line-height:1.6;
+        scroll-behavior: smooth;
+        background: radial-gradient(circle at top left, #7C3AED, #A855F7, #1E1E1E);
+        color:#F9FAFB;
+    }
+
+    /* Navbar */
+    .navbar { position: fixed; top:20px; left:50%; transform:translateX(-50%); background: rgba(0,0,0,0.4); backdrop-filter: blur(10px); border-radius:20px; padding:10px 30px; display:flex; gap:25px; box-shadow:0 8px 25px rgba(0,0,0,0.25); z-index:1000; }
+    .navbar a { text-decoration:none; color:#F9FAFB; font-weight:bold; padding:5px 10px; border-radius:10px; transition:0.3s; }
+    .navbar a:hover { color:#A855F7; background-color: rgba(255,255,255,0.1); }
+
+    header { padding:150px 20px 60px 20px; text-align:center; }
+    header h1 { font-size:3rem; margin-bottom:10px; color:#FFFFFF; text-shadow:2px 2px 10px rgba(0,0,0,0.4);}
+    header p { font-size:1.2rem; color:#E0E0E0; text-shadow:1px 1px 5px rgba(0,0,0,0.3); }
+
+    section { padding:100px 20px; max-width:1100px; margin:auto; }
+    h2 { margin-bottom:40px; color:#FFFFFF; text-align:center; font-size:2.2rem; text-shadow:1px 1px 8px rgba(0,0,0,0.4); }
+
+    .card { background: rgba(0,0,0,0.5); backdrop-filter: blur(15px); border-radius:20px; padding:25px; box-shadow:0 8px 25px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; color:#F9FAFB; margin-bottom:20px; }
+    .card:hover { transform:translateY(-5px) scale(1.02); box-shadow:0 15px 35px rgba(0,0,0,0.5); }
+
+    /* Serviços */
+    .services { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+    .service-card { flex:1 1 250px; text-align:center; }
+    .service-card h3 { margin-bottom:15px; color:#A855F7; }
+
+    /* Projetos */
+    .projects { display:flex; flex-direction:column; gap:20px; }
+    .project-card h3 { margin-bottom:10px; color:#A855F7; }
+    .project-card button { background-color:#A855F7; color:white; border:none; padding:10px 20px; border-radius:12px; cursor:pointer; font-weight:bold; transition:0.3s; }
+    .project-card button:hover { background-color:#7C3AED; }
+
+    /* Contato */
+    .contact-cards { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; margin-top:40px; }
+    .contact-card { width:200px; text-align:center; cursor:pointer; }
+    .contact-card .icon { font-size:2.5rem; margin-bottom:15px; color:#FFFFFF; text-shadow:1px 1px 6px rgba(0,0,0,0.4);}
+    .contact-card p { margin-bottom:5px; font-weight:bold; color:#FFFFFF; text-shadow:1px 1px 6px rgba(0,0,0,0.4); }
+
+    /* Footer */
+    footer { background-color: rgba(0,0,0,0.6); color:white; text-align:center; padding:20px 0; border-radius:20px; margin:50px; font-size:0.9rem; }
+
+    @media (max-width:768px){ .services,.contact-cards{ flex-direction:column; align-items:center; } .navbar{ flex-direction:column; gap:15px; padding:15px 20px; } }
+</style>
+</head>
+<body>
+
+<div class="navbar">
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+</div>
+
+<header>
+    <h1>Rian Pluma Gomes</h1>
+    <p>Transformando ideias em soluções digitais inteligentes | Desenvolvedor Python & Freelancer</p>
+</header>
+
+<section id="sobre">
+    <h2>Sobre mim</h2>
+    <div class="card">
+        <p>Sou Rian Pluma Gomes, desenvolvedor Python apaixonado por criar sistemas eficientes e aplicativos intuitivos. Trabalho com automações, dashboards e integração de APIs, sempre buscando otimizar processos e gerar valor real para empresas e clientes. Meu foco é transformar desafios complexos em soluções simples e funcionais.</p>
+    </div>
+</section>
+
+<section id="servicos">
+    <h2>Meus Serviços</h2>
+    <div class="services">
+        <div class="service-card card">
+            <h3>Desenvolvimento Python</h3>
+            <p>Criação de sistemas personalizados, scripts automatizados e integração com APIs para otimizar processos e aumentar produtividade.</p>
+        </div>
+        <div class="service-card card">
+            <h3>Interface Gráfica</h3>
+            <p>Aplicações intuitivas e elegantes usando PyQt6, Tkinter ou outras bibliotecas, garantindo experiência de usuário agradável.</p>
+        </div>
+        <div class="service-card card">
+            <h3>Dashboards e BI</h3>
+            <p>Visualização e análise de dados por meio de dashboards interativos, ajudando na tomada de decisões estratégicas.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projects">
+        <div class="project-card card">
+            <h3>MoneyYOU</h3>
+            <p>Plataforma de controle financeiro pessoal com gráficos interativos, múltiplos usuários e relatórios detalhados, desenvolvida em PyQt6.</p>
+            <button onclick="window.open('https://github.com/Rian1303/MoneyYOU_Project','_blank')">Ver Projeto</button>
+        </div>
+    </div>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <div class="contact-cards">
+        <div class="contact-card card" onclick="window.location.href='mailto:rian.programador@outlook.com'">
+            <div class="icon">📧</div>
+            <p>Email</p>
+        </div>
+        <div class="contact-card card" onclick="window.open('https://www.linkedin.com/in/rianplumagomes','_blank')">
+            <div class="icon">💼</div>
+            <p>LinkedIn</p>
+        </div>
+        <div class="contact-card card" onclick="window.open('https://www.github.com/Rian1303','_blank')">
+            <div class="icon">🐱</div>
+            <p>GitHub</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Rian Pluma Gomes | Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
