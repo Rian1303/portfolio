@@ -1,0 +1,102 @@
+.services-page {
+  padding-top: 80px;
+  min-height: 100vh;
+  background-color: #1e1e1e;
+  color: #ffffff;
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.services-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #ffffff;
+  text-shadow: 1px 1px 8px rgba(0,0,0,0.4);
+}
+
+.services-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 300px));
+  gap: 25px;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.service-card {
+  background-color: #333333;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 160px;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+  color: ffffff;
+  font-size: 1.2rem;
+}
+
+.service-card p {
+  color: #E0E0E0;
+  font-weight: normal;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 500px;
+  width: 90%;
+  color: #fff;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.5);
+}
+
+.modal-content h2 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.modal-content p {
+  color: #E0E0E0;
+  line-height: 1.6;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}

@@ -1,0 +1,23 @@
+.footer {
+  background-color: #1E1E1E; /* cinza escuro */
+  color: #F9FAFB;             /* branco suave */
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.9rem;
+  border-top: 1px solid #424242; /* leve divisão */
+}
+
+.footer-icons {
+  margin-bottom: 10px;
+}
+
+.footer-icons a {
+  color: #F9FAFB;
+  margin: 0 15px;
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+
+.footer-icons a:hover {
+  color: #A0A0A0; /* destaque suave ao passar o mouse */
+}
